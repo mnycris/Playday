@@ -1,0 +1,6 @@
+{
+ "name":"PLAYDAY! The First Serve", "short_name":"PLAYDAY!",
+ "display":"standalone","orientation":"landscape","start_url":"./","scope":"./",
+ "background_color":"#176adc","theme_color":"#176adc",
+ "icons":[{"src":"icon.png","type":"image/png","sizes":"512x512","purpose":"any maskable"}]
+}
