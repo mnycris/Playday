@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PLAYDAY! · The First Serve</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#176adc">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./touch.png">
+  <link rel="icon" href="./icon.svg">
+  <style>body:not(:has(main[class])) #turn{display:none}body{background:#176adc;margin:0}#load{position:fixed;inset:0;display:grid;place-items:center;color:white;font:900 20px system-ui}</style>
+</head>
+<body>
+  <canvas aria-label="Sunbeam Court"></canvas>
+  <main></main>
+  <div id="load">Warming up…</div>
+  <div id="turn">Turn your phone sideways to play</div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
